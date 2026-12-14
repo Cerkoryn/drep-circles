@@ -1,0 +1,124 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>DRep budget circles · 2027 Cardano NCL</title>
+    <meta
+      name="description"
+      content="Cardano DRep budget circles for the 2027 treasury Net Change Limit, collected beside Intersect's 520M ADA info action."
+    />
+    <meta property="og:title" content="DRep budget circles" />
+    <meta
+      property="og:description"
+      content="Proposed 2027 treasury circles from Cardano DReps, with the original posts and a comparison to Intersect's 520M ADA NCL."
+    />
+    <meta name="theme-color" content="#07090f" />
+    <link rel="icon" href="/favicon.svg" type="image/svg+xml" />
+  </head>
+  <body>
+    <a class="skip" href="#circles">Skip to circles</a>
+    <header class="site-header">
+      <div class="wrap header-inner">
+        <a class="brand" href="#top">
+          <svg class="brand-mark" viewBox="0 0 36 36" width="36" height="36" aria-hidden="true">
+            <rect width="36" height="36" rx="10" fill="#10151f" />
+            <circle cx="18" cy="18" r="10" fill="none" stroke="#2ec8ff" stroke-width="4" />
+            <circle cx="18" cy="18" r="10" fill="none" stroke="#f2c14e" stroke-width="4" stroke-dasharray="16 48" transform="rotate(-40 18 18)" />
+          </svg>
+          <span class="brand-text">
+            <strong>DRep circles</strong>
+            <span>2027 treasury NCL</span>
+          </span>
+        </a>
+        <nav class="nav" aria-label="Page">
+          <a href="#circles">Circles</a>
+          <a href="#compare">Comparison</a>
+          <a href="#add">Add yours</a>
+        </nav>
+      </div>
+    </header>
+
+    <main id="top" class="wrap">
+      <section class="hero">
+        <p class="kicker">Cardano · 2027 treasury</p>
+        <h1>DRep <em>budget circles</em></h1>
+        <p class="lede">
+          A budget circle is a DRep's drawing of the 2027 Net Change Limit: one total, split across budget domains, usually as a donut. Charles Hoskinson asked DReps to post theirs after
+          <a href="https://x.com/i/broadcasts/2qVyENLqemJzKA">Drawing Circles and the NCL</a>,
+          then asked who would
+          <a href="https://x.com/IOHK_Charles/status/2132279380445679688">put the circles in one place</a>.
+          This site is that collection, kept by Ryan Wiley (@Cerkoryn).
+        </p>
+        <p class="lede">
+          Every number is copied from the post it came from. The source link and the date sit on the card. Means and medians are worked out on this page from the circles that include figures, and they are labelled as computed.
+        </p>
+        <div id="reference" class="reference"></div>
+      </section>
+
+      <section id="circles">
+        <div class="section-head">
+          <div>
+            <p class="kicker">The posts</p>
+            <h2>Circles</h2>
+          </div>
+          <p id="circle-count">Loading circles…</p>
+        </div>
+        <div id="circle-grid" class="cards"></div>
+      </section>
+
+      <section id="compare">
+        <div class="section-head">
+          <div>
+            <p class="kicker">Side by side</p>
+            <h2>Comparison</h2>
+          </div>
+          <p>Totals, the mix inside each circle, and each domain across the people who posted a figure.</p>
+        </div>
+        <div id="compare-root"></div>
+      </section>
+
+      <section id="add">
+        <div class="section-head">
+          <div>
+            <p class="kicker">Pull request</p>
+            <h2>Add your circle</h2>
+          </div>
+        </div>
+        <div class="add">
+          <p>
+            The page reads <code>data/circles.json</code>. Adding a circle means a pull request with a record in that file and, when the post has one, the original image under <code>public/images/</code>. The layout code can stay as it is.
+          </p>
+          <ol>
+            <li>Fork <a id="repo-link" href="https://github.com/Cerkoryn/drep-circles">Cerkoryn/drep-circles</a> and branch from <code>main</code>.</li>
+            <li>Save the original image as <code>public/images/{handle}_{post id}.jpg</code> (or <code>.png</code>). In the data file the path is <code>images/…</code>, without the <code>public/</code> prefix.</li>
+            <li>Add an object to the <code>circles</code> array. Keep the category labels you posted. Map each label to a canonical domain key. If one slice covers several domains, list every key and set <code>merged</code> to true. An explicit zero stays <code>0</code>. Where you have no figure, use <code>null</code>.</li>
+            <li>Include <code>post_url</code> and <code>posted_at</code>. Open the pull request. The template asks for the post and the date.</li>
+          </ol>
+          <p>
+            The field guide is in <a id="contributing-link" href="https://github.com/Cerkoryn/drep-circles/blob/main/CONTRIBUTING.md">CONTRIBUTING.md</a>.
+            A check in the build confirms the ADA on a circle adds up to its total, and that a complete circle accounts for all seven domains.
+          </p>
+        </div>
+      </section>
+    </main>
+
+    <footer class="site-footer wrap">
+      <p>Original images belong to the people who posted them and are shown with a link to the post.</p>
+      <p>A community collection by Ryan Wiley (@Cerkoryn). Served from this repository with GitHub Pages.</p>
+    </footer>
+
+    <dialog id="lightbox" aria-label="Original circle image">
+      <div class="lightbox-frame">
+        <button id="lightbox-close" class="close" type="button">Close</button>
+        <img id="lightbox-img" alt="" />
+        <p id="lightbox-caption"></p>
+      </div>
+    </dialog>
+
+    <noscript>
+      <p class="wrap">This page draws the circles from <code>data/circles.json</code> and needs JavaScript.</p>
+    </noscript>
+    <script type="module" src="/src/main.js"></script>
+  </body>
+</html>
