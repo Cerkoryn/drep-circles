@@ -414,6 +414,69 @@
           "stated_percent": 3
         }
       ]
+    },
+    {
+      "id": "hix-coffeepool",
+      "name": "hix_coffeepool",
+      "chart_name": "hix_coffeepool",
+      "x_handle": "hix_coffeepool",
+      "role": "DRep",
+      "drep_id": "drep1ygnh2uf4wkc8ldgfxwz7rzuga3m8jtqew9xh5g3n587mg6g3ge0sj",
+      "post_url": "https://x.com/hix_coffeepool/status/2132395764710342924",
+      "posted_at": "2026-12-14T08:42:22Z",
+      "image": "images/hix_coffeepool_2132395764710342924.png",
+      "image_width": 1600,
+      "image_height": 900,
+      "proposed_ncl_ada": 70000000,
+      "status": "complete",
+      "source_label": "Read from the posted image",
+      "shared_by_charles": false,
+      "notes": "The total is set at about 15% of the previous year's staking rewards, estimated at ~470M ADA for 2026. The post says to decide what is affordable first, then work within it. Four domains are explicitly 0.",
+      "allocations": [
+        {
+          "label": "Core Development & Maintenance",
+          "domains": ["core"],
+          "ada": 59000000,
+          "stated_percent": 84.3
+        },
+        {
+          "label": "Applied Research",
+          "domains": ["research"],
+          "ada": 10000000,
+          "stated_percent": 14.3
+        },
+        {
+          "label": "Governance Coordination",
+          "domains": ["governance"],
+          "ada": 1000000,
+          "stated_percent": 1.4,
+          "note": "Necessary tools only."
+        },
+        {
+          "label": "Adoption & Ecosystem Growth",
+          "domains": ["adoption"],
+          "ada": 0,
+          "stated_percent": 0
+        },
+        {
+          "label": "Marketing, Analysts & Events",
+          "domains": ["marketing"],
+          "ada": 0,
+          "stated_percent": 0
+        },
+        {
+          "label": "Open Contributions",
+          "domains": ["open"],
+          "ada": 0,
+          "stated_percent": 0
+        },
+        {
+          "label": "Developer Support",
+          "domains": ["developer_support"],
+          "ada": 0,
+          "stated_percent": 0
+        }
+      ]
     }
   ]
 }
