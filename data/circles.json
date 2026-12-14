@@ -1,0 +1,419 @@
+{
+  "schema_version": 1,
+  "reference": {
+    "name": "Intersect 2027 NCL info action",
+    "action_id": "gov_action1udcsf62atz6elc3fl0a3gvtdzh62z7ztfkt0387aawg3lq02kyvsq694cc5",
+    "proposed_ncl_ada": 520000000,
+    "note": "The percentages are the rounded reference split and add up to 100. The ADA amounts are the proposal's domain totals and add up to 520M. A rounded percentage is not a second measurement: 48% of 520M is not 252M. Charts on this site use the ADA amounts. Chris O's image independently shows adoption cut from 252M, core, open contributions, and applied research left untouched at 150M, 35M, and 15M, and the remaining bucket at 68M."
+  },
+  "domains": [
+    {
+      "key": "adoption",
+      "name": "Adoption & Ecosystem Growth",
+      "intersect_ada": 252000000,
+      "intersect_percent": 48
+    },
+    {
+      "key": "core",
+      "name": "Core Development & Maintenance",
+      "intersect_ada": 150000000,
+      "intersect_percent": 29
+    },
+    {
+      "key": "marketing",
+      "name": "Marketing, Analysts & Events",
+      "intersect_ada": 38000000,
+      "intersect_percent": 7
+    },
+    {
+      "key": "open",
+      "name": "Open Contributions",
+      "intersect_ada": 35000000,
+      "intersect_percent": 7
+    },
+    {
+      "key": "governance",
+      "name": "Governance Coordination",
+      "intersect_ada": 24000000,
+      "intersect_percent": 5
+    },
+    {
+      "key": "research",
+      "name": "Applied Research",
+      "intersect_ada": 15000000,
+      "intersect_percent": 3
+    },
+    {
+      "key": "developer_support",
+      "name": "Developer Support",
+      "intersect_ada": 6000000,
+      "intersect_percent": 1
+    }
+  ],
+  "circles": [
+    {
+      "id": "adam-dean",
+      "name": "Adam Dean",
+      "chart_name": "Adam Dean",
+      "x_handle": "adamKDean",
+      "role": null,
+      "drep_id": null,
+      "post_url": "https://x.com/adamKDean/status/2131749935737663962",
+      "posted_at": "2026-12-12T13:56:05Z",
+      "image": "images/adamKDean_2131749935737663962.png",
+      "image_width": 377,
+      "image_height": 286,
+      "proposed_ncl_ada": null,
+      "status": "no_numbers",
+      "source_label": "No numbers posted yet",
+      "shared_by_charles": true,
+      "charles_share_url": "https://x.com/IOHK_Charles/status/2131899822311702974",
+      "notes": "The post says he is still working on his circles. The image is the Cardano logo. He discusses how the treasury might be staffed and names candidate areas, and he does not give a total or a split. Charles Hoskinson quote-posted it.",
+      "allocations": []
+    },
+    {
+      "id": "ed-n-stuff",
+      "name": "Ed n'Stuff",
+      "chart_name": "Ed n'Stuff",
+      "x_handle": "EdnStuff",
+      "role": null,
+      "drep_id": null,
+      "post_url": "https://x.com/EdnStuff/status/2131887400037077241",
+      "posted_at": "2026-12-12T23:02:19Z",
+      "image": "images/EdnStuff_2131887400037077241.jpg",
+      "image_width": 1344,
+      "image_height": 756,
+      "proposed_ncl_ada": null,
+      "status": "no_numbers",
+      "source_label": "No numbers posted yet",
+      "shared_by_charles": true,
+      "charles_share_url": "https://x.com/IOHK_Charles/status/2131894597450420369",
+      "notes": "A qualitative framework with his own priority names. No NCL total, no percentages, and no ADA amounts. These labels are left unmapped: he did not assign them to Intersect's seven domains. The image's third priority reads \"shared builder tooling & connectors.\" Charles Hoskinson quote-posted it.",
+      "allocations": [
+        {
+          "label": "Priority #1 - DeFi moat & liquidity rails",
+          "domains": [],
+          "ada": null,
+          "stated_percent": null
+        },
+        {
+          "label": "Priority #2 - Core L1 maintenance consortium",
+          "domains": [],
+          "ada": null,
+          "stated_percent": null
+        },
+        {
+          "label": "Priority #3 - Shared tooling & connectors",
+          "domains": [],
+          "ada": null,
+          "stated_percent": null
+        },
+        {
+          "label": "Hard cap (#4) - Lean governance & admin cap",
+          "domains": [],
+          "ada": null,
+          "stated_percent": null
+        }
+      ]
+    },
+    {
+      "id": "chris-o",
+      "name": "Chris O",
+      "chart_name": "Chris O",
+      "x_handle": "TheOCcryptobro",
+      "role": null,
+      "drep_id": null,
+      "post_url": "https://x.com/TheOCcryptobro/status/2131922390838067296",
+      "posted_at": "2026-12-13T01:21:21Z",
+      "image": "images/TheOCcryptobro_2131922390838067296.jpg",
+      "image_width": 1600,
+      "image_height": 900,
+      "proposed_ncl_ada": 300000000,
+      "status": "complete",
+      "source_label": "Read from the posted image",
+      "shared_by_charles": true,
+      "charles_share_url": "https://x.com/IOHK_Charles/status/2131922464829804688",
+      "notes": "Double-ring chart: the outer ring is Intersect's 520M and the inner ring is his 300M. Core development, open contributions, and applied research are marked untouched. Ecosystem adoption is described as cut from 252M. Marketing, events, gov, other is printed as 0 and marked CUT; the image says that bucket was 68M. His profile describes him as a former DRep. Charles Hoskinson quote-posted it. The ADA amounts also appear in the post text and match the image.",
+      "allocations": [
+        {
+          "label": "Core development",
+          "domains": ["core"],
+          "ada": 150000000,
+          "stated_percent": 50
+        },
+        {
+          "label": "Ecosystem adoption",
+          "domains": ["adoption"],
+          "ada": 100000000,
+          "stated_percent": 33
+        },
+        {
+          "label": "Open contributions",
+          "domains": ["open"],
+          "ada": 35000000,
+          "stated_percent": 12
+        },
+        {
+          "label": "Applied research",
+          "domains": ["research"],
+          "ada": 15000000,
+          "stated_percent": 5
+        },
+        {
+          "label": "Marketing, events, gov, other",
+          "domains": ["marketing", "governance", "developer_support"],
+          "merged": true,
+          "ada": 0,
+          "stated_percent": null,
+          "zero_label": "CUT",
+          "note": "One slice, set to 0. The image says this bucket was 68M on the Intersect proposal. Marketing 38M + governance 24M + developer support 6M = 68M, and those are the three Intersect domains he does not list on their own. No percent was printed for this row."
+        }
+      ]
+    },
+    {
+      "id": "mr-cata",
+      "name": "mr_cata",
+      "chart_name": "mr_cata",
+      "x_handle": "mr_cata",
+      "role": "DRep",
+      "drep_id": "drep1yfdfs28uwafjgmrkatdektlzrvha2cmvqjhuz700e04mawq23rmrg",
+      "post_url": "https://x.com/mr_cata/status/2132143633033810349",
+      "posted_at": "2026-12-13T16:00:00Z",
+      "time_note": "Recorded as Dec 13, 2026, 11:00 AM ET in the collection notes. Seconds were not captured.",
+      "image": null,
+      "proposed_ncl_ada": 314000000,
+      "status": "partial",
+      "source_label": "Values from post text, partial",
+      "shared_by_charles": false,
+      "notes": "Figures are taken from the post text. No image for this post is in the collection. Adoption is 126M from the treasury, inside the 314M total, plus 126M matched by the CF that is outside the total. Governance, research, and developer support are one group, described as funded from the remaining current NCL, with no amount given for this circle. Open contributions are cut. This post was not quote-posted by Charles Hoskinson.",
+      "allocations": [
+        {
+          "label": "Core Dev & Maintenance",
+          "domains": ["core"],
+          "ada": 150000000,
+          "stated_percent": null
+        },
+        {
+          "label": "Adoption & Ecosystem Growth",
+          "domains": ["adoption"],
+          "ada": 126000000,
+          "stated_percent": null,
+          "outside_ncl": {
+            "ada": 126000000,
+            "note": "CF-matched, and not counted in the 314M total"
+          }
+        },
+        {
+          "label": "Marketing, Analysts & Events",
+          "domains": ["marketing"],
+          "ada": 38000000,
+          "stated_percent": null
+        },
+        {
+          "label": "Governance, Research and Dev Support",
+          "domains": ["governance", "research", "developer_support"],
+          "merged": true,
+          "ada": null,
+          "stated_percent": null,
+          "note": "Funded from the remaining current NCL. No ADA amount was posted for this circle."
+        },
+        {
+          "label": "Open Contributions",
+          "domains": ["open"],
+          "ada": 0,
+          "stated_percent": null,
+          "zero_label": "CUT"
+        }
+      ]
+    },
+    {
+      "id": "holland-brazier",
+      "name": "Holland Brazier",
+      "chart_name": "Holland Brazier",
+      "x_handle": "HollandBrazier",
+      "role": "DRep",
+      "drep_id": null,
+      "post_url": "https://x.com/HollandBrazier/status/2132163585606578669",
+      "posted_at": "2026-12-13T17:19:47Z",
+      "image": "images/HollandBrazier_2132163585606578669.jpg",
+      "image_width": 1440,
+      "image_height": 1000,
+      "proposed_ncl_ada": 350000000,
+      "status": "complete",
+      "source_label": "Read from the posted image",
+      "shared_by_charles": true,
+      "charles_share_url": "https://x.com/IOHK_Charles/status/2132203353639969196",
+      "notes": "The image is labeled a discussion draft and signed Holland Brazier, Cardano DRep, Digital Aviation Pool / AVI8. The post groups developer support and applied research as 55M (30M + 25M on the image) and open contributions, governance, and outreach as 45M (20M + 15M + 10M). The table on the image is the source for each slice. Charles Hoskinson quote-posted it.",
+      "allocations": [
+        {
+          "label": "Core development & maintenance",
+          "domains": ["core"],
+          "ada": 150000000,
+          "stated_percent": 42.86
+        },
+        {
+          "label": "Adoption & ecosystem growth",
+          "domains": ["adoption"],
+          "ada": 100000000,
+          "stated_percent": 28.57
+        },
+        {
+          "label": "Developer support",
+          "domains": ["developer_support"],
+          "ada": 30000000,
+          "stated_percent": 8.57
+        },
+        {
+          "label": "Applied research",
+          "domains": ["research"],
+          "ada": 25000000,
+          "stated_percent": 7.14
+        },
+        {
+          "label": "Open contributions",
+          "domains": ["open"],
+          "ada": 20000000,
+          "stated_percent": 5.71
+        },
+        {
+          "label": "Governance coordination",
+          "domains": ["governance"],
+          "ada": 15000000,
+          "stated_percent": 4.29
+        },
+        {
+          "label": "Marketing, analysis & events",
+          "domains": ["marketing"],
+          "ada": 10000000,
+          "stated_percent": 2.86
+        }
+      ]
+    },
+    {
+      "id": "ryan-wiley",
+      "name": "Ryan Wiley",
+      "chart_name": "Ryan Wiley",
+      "x_handle": "Cerkoryn",
+      "role": "DRep",
+      "drep_id": "drep1yglrf4el8gghum239fggvfrau25k2576y4dvcz65r2ukj8sqpsc2k",
+      "post_url": "https://x.com/Cerkoryn/status/2132224894381224060",
+      "posted_at": "2026-12-13T21:23:24Z",
+      "image": "images/Cerkoryn_2132224894381224060.jpg",
+      "image_width": 3200,
+      "image_height": 1800,
+      "proposed_ncl_ada": 275000000,
+      "status": "complete",
+      "source_label": "Read from the posted image",
+      "shared_by_charles": false,
+      "notes": "Ryan's own circle. The post text states the 275M total and says it roughly matches the previous year's treasury revenue. The image is the source for the split. It sets standalone applied research to 0%, with the note that focus shifts to adoption and shipping, and it compares 275M with a 277M trailing 73-epoch revenue figure, estimated 2027 revenue of about 245–260M, and the 520M proposal.",
+      "allocations": [
+        {
+          "label": "Adoption & Ecosystem Growth",
+          "domains": ["adoption"],
+          "ada": 96250000,
+          "stated_percent": 35
+        },
+        {
+          "label": "Core Dev & Maintenance",
+          "domains": ["core"],
+          "ada": 55000000,
+          "stated_percent": 20
+        },
+        {
+          "label": "Open Contribution",
+          "domains": ["open"],
+          "ada": 55000000,
+          "stated_percent": 20
+        },
+        {
+          "label": "Developer Support",
+          "domains": ["developer_support"],
+          "ada": 27500000,
+          "stated_percent": 10
+        },
+        {
+          "label": "Marketing & Events",
+          "domains": ["marketing"],
+          "ada": 27500000,
+          "stated_percent": 10
+        },
+        {
+          "label": "Governance Coordination",
+          "domains": ["governance"],
+          "ada": 13750000,
+          "stated_percent": 5
+        },
+        {
+          "label": "Applied Research (standalone)",
+          "domains": ["research"],
+          "ada": 0,
+          "stated_percent": 0,
+          "note": "Explicitly 0% on the image. Focus shifts to adoption and shipping."
+        }
+      ]
+    },
+    {
+      "id": "corroon",
+      "name": "Corroon",
+      "chart_name": "Corroon",
+      "x_handle": "corroonian",
+      "role": "DRep",
+      "drep_id": null,
+      "post_url": "https://x.com/corroonian/status/2132258373949063413",
+      "posted_at": "2026-12-13T23:36:26Z",
+      "image": "images/corroonian_2132258373949063413.jpg",
+      "image_width": 2000,
+      "image_height": 1600,
+      "proposed_ncl_ada": 285000000,
+      "status": "complete",
+      "source_label": "Read from the posted image",
+      "shared_by_charles": true,
+      "charles_share_url": "https://x.com/IOHK_Charles/status/2132260003008704813",
+      "notes": "Signed Corroon, Cardano DRep. The image also shows projected inflows of 245M ADA, a proposed NCL of 285M ADA, and a projected treasury reduction of 40M ADA. Percentages in the post text match the image. No bech32 DRep ID is stated. Charles Hoskinson quote-posted it.",
+      "allocations": [
+        {
+          "label": "Core Development & Maintenance",
+          "domains": ["core"],
+          "ada": 133950000,
+          "stated_percent": 47
+        },
+        {
+          "label": "Adoption, DeFi & Ecosystem Growth",
+          "domains": ["adoption"],
+          "ada": 85500000,
+          "stated_percent": 30
+        },
+        {
+          "label": "Developer Support",
+          "domains": ["developer_support"],
+          "ada": 19950000,
+          "stated_percent": 7
+        },
+        {
+          "label": "Applied Research",
+          "domains": ["research"],
+          "ada": 14250000,
+          "stated_percent": 5
+        },
+        {
+          "label": "Marketing, Education & Community Growth",
+          "domains": ["marketing"],
+          "ada": 11400000,
+          "stated_percent": 4
+        },
+        {
+          "label": "Governance Coordination & Accountability",
+          "domains": ["governance"],
+          "ada": 11400000,
+          "stated_percent": 4
+        },
+        {
+          "label": "Open Contributions",
+          "domains": ["open"],
+          "ada": 8550000,
+          "stated_percent": 3
+        }
+      ]
+    }
+  ]
+}
