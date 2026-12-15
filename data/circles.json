@@ -414,6 +414,68 @@
           "stated_percent": 3
         }
       ]
+    },
+    {
+      "id": "cryptorich",
+      "name": "CryptoRich",
+      "chart_name": "CryptoRich",
+      "x_handle": "CryptoRichBlog",
+      "role": "DRep",
+      "drep_id": "drep1yfkn463gfmajw3v0nva9cds6cvzghsvv6pdgn2ywmqv684q9u7ph4",
+      "post_url": "https://x.com/CryptoRichBlog/status/2132448693592989756",
+      "posted_at": "2026-12-14T12:12:42Z",
+      "image": "images/CryptoRichBlog_2132448693592989756.png",
+      "image_width": 3200,
+      "image_height": 1800,
+      "proposed_ncl_ada": 500000000,
+      "status": "complete",
+      "source_label": "Read from the posted image",
+      "shared_by_charles": false,
+      "notes": "Keeps Intersect's split and cuts Marketing, Analysts & Events from 38M to 18M, flat with the 2026 cap. Argues the NCL is a ceiling, not a budget, and attaches process conditions: USD plans under an ADA cap, quarterly domain reports and one shared DRep activity report.",
+      "allocations": [
+        {
+          "label": "Adoption & Ecosystem Growth",
+          "domains": ["adoption"],
+          "ada": 252000000,
+          "stated_percent": 50.4
+        },
+        {
+          "label": "Core Development & Maintenance",
+          "domains": ["core"],
+          "ada": 150000000,
+          "stated_percent": 30
+        },
+        {
+          "label": "Open Contributions",
+          "domains": ["open"],
+          "ada": 35000000,
+          "stated_percent": 7
+        },
+        {
+          "label": "Governance Coordination",
+          "domains": ["governance"],
+          "ada": 24000000,
+          "stated_percent": 4.8
+        },
+        {
+          "label": "Marketing, Analysts & Events",
+          "domains": ["marketing"],
+          "ada": 18000000,
+          "stated_percent": 3.6
+        },
+        {
+          "label": "Applied Research",
+          "domains": ["research"],
+          "ada": 15000000,
+          "stated_percent": 3
+        },
+        {
+          "label": "Developer Support",
+          "domains": ["developer_support"],
+          "ada": 6000000,
+          "stated_percent": 1.2
+        }
+      ]
     }
   ]
 }
